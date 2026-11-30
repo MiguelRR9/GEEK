@@ -1,0 +1,42 @@
+[
+  {
+    "id": "redes-sociales",
+    "nombre": "Redes Sociales",
+    "descripcion_corta": "Estrategia, planificación y gestión de contenido para fortalecer tu presencia digital.",
+    "descripcion_larga": "Diseñamos una estrategia de redes sociales alineada con los objetivos de tu negocio. Definimos pilares de contenido, calendario editorial, estilo visual y mensajes clave para ayudarte a comunicar mejor, atraer clientes y mantener una presencia digital constante.",
+    "servicios_ofrecidos": ["Diagnóstico de presencia digital", "Plan de contenido mensual", "Diseño de piezas para redes", "Redacción de copys", "Recomendaciones de mejora y medición"],
+    "ruta_imagen": "images/redes_sociales.webp"
+  },
+  {
+    "id": "gestion-comercial",
+    "nombre": "Gestión Comercial",
+    "descripcion_corta": "Organización y mejora del proceso de ventas para captar y fidelizar clientes.",
+    "descripcion_larga": "Analizamos tu proceso comercial, tus canales de venta y la forma en que gestionas clientes. A partir de ello proponemos acciones prácticas para mejorar seguimiento, conversión, fidelización y control comercial.",
+    "servicios_ofrecidos": ["Diagnóstico comercial", "Organización de base de clientes", "Diseño de flujo de ventas", "Estrategias de fidelización", "Recomendaciones de CRM"],
+    "ruta_imagen": "images/mercado.jpg"
+  },
+  {
+    "id": "gestion-de-procesos",
+    "nombre": "Gestión de Procesos",
+    "descripcion_corta": "Mejora de flujos de trabajo internos para reducir desorden, tiempos y tareas manuales.",
+    "descripcion_larga": "Mapeamos los procesos clave de tu negocio para detectar cuellos de botella, tareas repetitivas y oportunidades de digitalización. El objetivo es que tu equipo trabaje con más orden, claridad y eficiencia.",
+    "servicios_ofrecidos": ["Levantamiento de procesos", "Identificación de cuellos de botella", "Propuesta de mejora", "Digitalización de flujos", "Indicadores básicos de control"],
+    "ruta_imagen": "images/soluciones.webp"
+  },
+  {
+    "id": "gestion-administrativa",
+    "nombre": "Gestión Administrativa",
+    "descripcion_corta": "Apoyo para ordenar documentos, reportes, inventarios y controles internos.",
+    "descripcion_larga": "Te ayudamos a estructurar mejor la gestión administrativa de tu negocio mediante herramientas simples, reportes claros y controles internos que faciliten la toma de decisiones.",
+    "servicios_ofrecidos": ["Organización documental", "Control de reportes internos", "Apoyo en inventarios", "Plantillas de gestión", "Mejora de seguimiento administrativo"],
+    "ruta_imagen": "images/inventario.jpg"
+  },
+  {
+    "id": "tecnologia",
+    "nombre": "Tecnología",
+    "descripcion_corta": "Soluciones digitales, desarrollo web y herramientas para mejorar la operación del negocio.",
+    "descripcion_larga": "Implementamos soluciones digitales enfocadas en utilidad real: sitios web, automatizaciones simples, formularios, herramientas internas y mejoras tecnológicas que ayuden a tu negocio a trabajar mejor.",
+    "servicios_ofrecidos": ["Desarrollo web", "Landing pages", "Formularios y automatizaciones", "Herramientas internas", "Optimización digital"],
+    "ruta_imagen": "images/tecnologia.jpg"
+  }
+]

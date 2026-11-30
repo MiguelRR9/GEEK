@@ -33,8 +33,9 @@ for (const width of [360, 390, 768, 1024, 1440]) {
       await expect(menu).toHaveAttribute('aria-expanded', 'false');
     }
     if (width === 390 || width === 1440) {
+      await page.emulateMedia({ reducedMotion: 'reduce' });
       await page.goto('/');
-      await page.screenshot({ path: `test-results/portada-${width}.png`, fullPage: true, animations: 'disabled' });
+      await page.screenshot({ path: `test-results/portada-${width}.png`, animations: 'disabled' });
     }
   });
 }

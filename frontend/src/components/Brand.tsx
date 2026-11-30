@@ -1,6 +1,5 @@
 export function Brand({ inverse = false }: { inverse?: boolean }) {
   return <a className={`brand ${inverse ? 'brand--inverse' : ''}`} href="#inicio" aria-label="GEEK, ir al inicio">
-    <span className="brand__name">GEEK<span className="brand__period">.</span></span>
-    <span className="brand__caption">Espacio para logotipo original</span>
+    <img className="brand__logo" src={`/assets/geek/${inverse ? 'logo_blanco.png' : 'logo.png'}`} alt="GEEK — Let’s be better" width="1080" height="402" />
   </a>;
 }

@@ -1,0 +1,23 @@
+﻿[
+    {
+        "rating":  5,
+        "photo":  "luis.webp",
+        "name":  "Dr. Luis Paredes",
+        "text":  "Geek transformó la forma en que comunico información médica. Me ayudaron a convertir conceptos complejos en contenido claro y atractivo para redes y a lanzar una serie de videos educativos. El engagement creció, recibí más consultas y ahora mis publicaciones llegan a audiencias que antes no alcanzaba. Profesionalismo, respeto por el contenido técnico y creatividad: una combinación perfecta. Gracias a ellos mi canal ya es una referencia local en salud preventiva.",
+        "role":  "Comunicación médica digital"
+    },
+    {
+        "rating":  5,
+        "photo":  "julia.webp",
+        "name":  "Julia Ramirez",
+        "text":  "Gracias al coaching de vida con Geek, logré organizar mis metas personales y profesionales de manera clara. Sus sesiones me ayudaron a tomar decisiones con seguridad, superar bloqueos y ganar confianza en mí misma. Ahora siento que avanzo con propósito y equilibrio en cada aspecto de mi vida.",
+        "role":  "Coaching de vida"
+    },
+    {
+        "rating":  5,
+        "photo":  "maria.webp",
+        "name":  "María Gomez",
+        "text":  "Antes de trabajar con Geek mi tienda era una más entre muchas; no sabíamos cómo diferenciarnos ni cómo vender online. El equipo de Geek nos ayudó con branding, fotos de producto y una estrategia sencilla de redes. En tres meses nuestras ventas por pedidos a domicilio aumentaron notablemente y los clientes empezaron a reconocer la marca. Lo que más valoro fue su enfoque práctico: acciones pequeñas y medibles que dieron resultados reales. Recomiendo a Geek para quien quiere crecer sin complicaciones.",
+        "role":  "Propietaria de Tienda de Abarrotes"
+    }
+]
