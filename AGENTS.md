@@ -13,9 +13,9 @@ Estas instrucciones se aplican a todas las futuras modificaciones de este reposi
 
 ### Estructura actual y evolución
 
-Actualmente la raíz contiene únicamente el frontend: `src/`, `public/`, `tests/`, `package.json` y sus configuraciones. Mantener esta estructura hasta que se autorice una reorganización; no mover archivos solo para ajustarlos a un esquema ideal.
+El frontend está aislado en `frontend/`: contiene `src/`, `public/`, `tests/`, `package.json`, `package-lock.json` y sus configuraciones. La raíz conserva la documentación y las reglas comunes. `backend/` y `database/` están reservados, sin implementación.
 
-Cuando se autorice incorporar los otros módulos, la estructura objetivo será:
+La estructura del repositorio es:
 
 ```text
 frontend/    React, TypeScript, Vite y pruebas de interfaz
@@ -62,7 +62,7 @@ La estructura objetivo no autoriza a crear backend, base de datos, autenticació
 
 ### Verificación y entrega
 
-- Frontend actual: `npm.cmd run build` y `npm.cmd test` en PowerShell. En otros entornos puede usarse `npm`. Las pruebas actuales utilizan Microsoft Edge según `playwright.config.ts`.
+- Frontend actual: ejecutar `npm.cmd install`, `npm.cmd run build` y `npm.cmd test` desde `frontend/` en PowerShell. Iniciar con `npm.cmd run dev` desde esa misma carpeta. En otros entornos puede usarse `npm`. Las pruebas actuales utilizan Microsoft Edge según `frontend/playwright.config.ts`.
 - Para cambios visuales, revisar navegación, teclado, formularios y tamaños de pantalla afectados; respetar movimiento reducido.
 - Al existir backend, usar su wrapper Maven o Gradle para pruebas y compilación según la configuración real del módulo.
 - Para migraciones, comprobar aplicación sobre una base de pruebas, compatibilidad y procedimiento de recuperación antes de ejecutarlas sobre datos reales.

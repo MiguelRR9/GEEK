@@ -1,6 +1,18 @@
-node_modules/
-dist/
+# Dependencias y compilaciones en cualquier módulo
+**/node_modules/
+**/dist/
+**/coverage/
+**/.vite/
+**/target/
+**/build/
+**/.gradle/
+# Configuración privada y registros
 *.local
-test-results/
-playwright-report/
+.env
+.env.*
+!.env.example
+*.log
+# Resultados de pruebas y caché de TypeScript
+**/test-results/
+**/playwright-report/
 *.tsbuildinfo

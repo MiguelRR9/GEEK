@@ -1,17 +1,20 @@
-# GEEK — Frontend visual, etapa 1
+# GEEK-PLATFORM
 
-React + TypeScript + Vite. Proyecto local, sin backend ni base de datos.
+Plataforma GEEK con módulos separados. El frontend visual utiliza React, TypeScript y Vite. Backend (Java y Spring Boot) y database (PostgreSQL) están reservados, sin implementación.
 
 ## Requisitos y ejecución
 
 Node.js 22 y npm. En PowerShell, si se bloquea npm.ps1, utilizar npm.cmd:
 
 ```powershell
+cd frontend
 npm.cmd install
 npm.cmd run dev
 ```
 
 Abrir la URL que imprime Vite (normalmente http://127.0.0.1:5173).
+
+Desde `frontend/`:
 
 ```powershell
 npm.cmd run build
@@ -20,13 +23,39 @@ npm.cmd run preview
 
 ## Verificación
 
+Desde `frontend/`:
+
 ```powershell
 npm.cmd test
 ```
 
-Las pruebas usan Microsoft Edge instalado en Windows. Para otro navegador, ajustar `channel` en `playwright.config.ts`. Comprueban enlaces internos, tarjetas desplegables, menú móvil, formulario deshabilitado y ausencia de desbordamiento en 360, 390, 768, 1024 y 1440 píxeles. Capturas locales en `test-results/` (no versionadas).
+Las pruebas usan Microsoft Edge instalado en Windows. Para otro navegador, ajustar `channel` en `frontend/playwright.config.ts`. Comprueban enlaces internos, tarjetas desplegables, menú móvil, formulario deshabilitado y ausencia de desbordamiento en 360, 390, 768, 1024 y 1440 píxeles. Capturas locales en `frontend/test-results/` (no versionadas).
 
 ## Organización
+
+```text
+GEEK-PLATFORM/
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   ├── tests/
+│   ├── index.html
+│   ├── package.json
+│   ├── package-lock.json
+│   ├── vite.config.ts
+│   ├── tsconfig.json
+│   └── playwright.config.ts
+├── backend/
+├── database/
+├── docs/
+├── AGENTS.md
+├── .gitignore
+└── README.md
+```
+
+La carpeta física del repositorio sigue siendo `C:\13 GEEK`; no es necesario renombrarla. `GEEK-PLATFORM` es el nombre documental de la plataforma.
+
+Rutas dentro de `frontend/`:
 
 - `src/components/`: cabecera, pie, identificación provisional de marca y títulos reutilizables.
 - `src/sections/`: Hero, Services, DigitalChannel, Coaching, About y Contact.
@@ -36,6 +65,8 @@ Las pruebas usan Microsoft Edge instalado en Windows. Para otro navegador, ajust
 - `src/styles/sections.css`: composición de secciones y adaptación responsive.
 - `public/assets/`: destino para recursos oficiales.
 - `tests/`: comprobaciones de navegación, interacción y tamaños de pantalla.
+
+Las reglas comunes están en `AGENTS.md`; el registro de reorganización, en `docs/reorganizacion-frontend.md`. Vite, TypeScript y Playwright resuelven sus rutas desde `frontend/`. No se modificaron componentes, contenido ni estilos al reorganizar.
 
 ## Fuentes y límites
 
