@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html data-language="es" data-region="bo" lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reseñas de clientes | GEEK</title>
+  <meta name="description" content="Conoce las experiencias y reseñas de clientes que trabajaron con GEEK en estrategia, gestión y tecnología." />
+  <link rel="canonical" href="https://geek.bo/resenas.html" />
+  <meta name="robots" content="index, follow" />
+  <link href="https://geek.bo/images/favicon.png" rel="icon" sizes="96x96" type="image/png" />
+  <link href="/images/apple-touch-icon.png" rel="apple-touch-icon" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Reseñas de clientes | GEEK" />
+  <meta property="og:description" content="Experiencias reales de personas y empresas que trabajaron con GEEK." />
+  <meta property="og:url" content="https://geek.bo/resenas.html" />
+  <meta property="og:image" content="https://geek.bo/images/logo-compartir.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="css/styles.css?v=20.3.0" rel="stylesheet" />
+  <link href="css/resenas.css?v=20.3.0" rel="stylesheet" />
+</head>
+<body class="reviews-archive-page">
+  <header class="main-header reviews-archive-header">
+    <a class="logo-container" href="/#inicio" aria-label="GEEK · Inicio">
+      <div class="logo-text-wrapper">
+        <img alt="Logo de GEEK" class="logo-light" src="images/logo.png" />
+        <img alt="Logo de GEEK" class="logo-dark" src="images/logo_blanco.png" />
+      </div>
+    </a>
+    <div class="theme-controls">
+      <button aria-label="Cambiar modo oscuro" class="mode-toggle-btn" id="dark-mode-toggle" type="button"><span aria-hidden="true">◐</span></button>
+      <button aria-label="Cambiar región" class="region-toggle-btn" id="region-toggle" title="Cambiar región" type="button">
+        <img alt="Bandera de Bolivia" id="region-flag-img" src="images/bol.png" />
+        <span class="region-flag-fallback hidden" id="region-flag-fallback">🇧🇴</span>
+      </button>
+    </div>
+    <button aria-label="Abrir menú" class="burger-menu" id="reviews-burger" type="button"><span class="burger-line"></span><span class="burger-line"></span><span class="burger-line"></span></button>
+    <nav class="main-nav" id="main-nav">
+      <ul>
+        <li><a data-i18n="nav.home" href="/#inicio">Inicio</a></li>
+        <li><a data-i18n="nav.about" href="/#quienes-somos">¿Quiénes Somos?</a></li>
+        <li><a data-i18n="nav.services" href="catalogo.html">Servicios</a></li>
+        <li><a class="is-current" data-i18n="nav.reviews" href="resenas.html" aria-current="page">Reseñas</a></li>
+        <li><a data-i18n="nav.contact" href="/#contactanos">Contáctanos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="reviews-archive-main">
+    <section class="reviews-archive-hero">
+      <div class="reviews-archive-hero-inner">
+        <a class="reviews-back-link" href="/#resenas" id="reviews-back-link">← Volver a GEEK</a>
+        <span class="reviews-archive-kicker">GEEK · EXPERIENCIAS</span>
+        <h1 id="reviews-archive-title">Lo que nuestros clientes cuentan sobre GEEK</h1>
+        <p id="reviews-archive-subtitle">Reunimos aquí todas las reseñas publicadas para que puedas conocer experiencias reales antes de trabajar con nosotros.</p>
+        <div class="reviews-archive-stats" aria-live="polite">
+          <article><strong id="reviews-total">—</strong><span id="reviews-total-label">reseñas publicadas</span></article>
+          <article><strong id="reviews-average">—</strong><span id="reviews-average-label">calificación promedio</span></article>
+        </div>
+        <div class="reviews-archive-actions">
+          <a class="reviews-archive-primary" href="/#resenas" id="reviews-leave-link">Dejar mi reseña</a>
+          <a class="reviews-archive-secondary" href="/#contactanos" id="reviews-contact-link">Hablar con GEEK</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews-archive-content" aria-labelledby="reviews-list-title">
+      <div class="reviews-archive-section-head">
+        <div><span class="reviews-archive-kicker" id="reviews-list-kicker">RESEÑAS VERIFICADAS</span><h2 id="reviews-list-title">Todas las experiencias</h2></div>
+        <p id="reviews-list-note">El orden de publicación es administrado desde GOS.</p>
+      </div>
+      <div class="reviews-archive-grid" id="reviews-archive-grid"><div class="reviews-archive-loading">Cargando reseñas…</div></div>
+      <div class="reviews-archive-load-wrap"><button id="reviews-load-more" class="reviews-load-more hidden" type="button">Cargar más reseñas</button></div>
+    </section>
+  </main>
+
+  <footer class="main-footer reviews-archive-footer">
+    <div class="footer-content-grid">
+      <div class="footer-item footer-logo"><img alt="Logo de GEEK" class="logo-img logo-light" src="images/logo.png" /><img alt="Logo de GEEK" class="logo-img logo-dark" src="images/logo_blanco.png" /></div>
+      <div class="footer-item footer-contact"><h3 data-i18n="footer.contact">Contacto</h3><ul><li><span data-i18n="footer.phone">Teléfono:</span> <a class="footer-whatsapp-link" href="https://wa.me/59167540115" target="_blank" rel="noopener noreferrer">+591 67540115</a></li></ul></div>
+      <div class="footer-item footer-social"><h3 data-i18n="footer.follow">Síguenos</h3><div class="social-links"><a aria-label="Facebook" href="https://www.facebook.com/GeekUser" target="_blank" rel="noopener noreferrer">f</a><a aria-label="Instagram" href="https://www.instagram.com/soy.geek.bo/" target="_blank" rel="noopener noreferrer">◎</a></div></div>
+    </div>
+    <div class="footer-copyright"><p data-i18n="footer.copyright">© 2026 Geek. Todos los derechos reservados.</p></div>
+  </footer>
+
+  <script>
+    window.GEEK_REVIEWS_API_BASE = window.GEEK_REVIEWS_API_BASE || 'https://gos.geek.bo/api/public-reviews';
+    window.GEEK_REVIEWS_SITE_KEY = window.GEEK_REVIEWS_SITE_KEY || 'geek-bo';
+  </script>
+  <script src="js/i18n.js?v=20.1.0"></script>
+  <script src="js/tema.js?v=19.6"></script>
+  <script src="js/resenas.js?v=20.3.0"></script>
+</body>
+</html>

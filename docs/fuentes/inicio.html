@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+
+<html data-language="es" data-region="bo" lang="es">
+<head>
+<meta name="facebook-domain-verification" content="ywc7o75fy9hsjmcfl5rmr6anc251fa" />
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+<title>Geek | Consultoría Digital, Desarrollo Web y Coaching en Bolivia</title>
+<meta content="Geek es la Consultoría Digital líder en Bolivia. Ofrecemos Estrategia, Desarrollo Web, Branding y Coaching de Negocios para llevar tu visión al éxito. ¡Avanza con nosotros!" name="description"/>
+<link href="https://geek.bo/" rel="canonical"/><link href="https://geek.bo/" hreflang="x-default" rel="alternate"/><link href="https://geek.bo/?region=cn" hreflang="zh-CN" rel="alternate"/><link href="https://geek.bo/?region=us" hreflang="en-US" rel="alternate"/><link href="https://geek.bo/?region=es" hreflang="es-ES" rel="alternate"/><link href="https://geek.bo/?region=bo" hreflang="es-BO" rel="alternate"/>
+<meta content="index, follow" name="robots"/>
+<link href="https://geek.bo/images/favicon.png" rel="icon" sizes="96x96" type="image/png"/>
+<link href="/images/apple-touch-icon.png" rel="apple-touch-icon"/>
+<meta content="Geek | Consultoría Digital, Coaching y Desarrollo Web" property="og:title"/>
+<meta content="Geek: Consultoría Digital y Coaching de Negocios en Bolivia. Estrategia, Desarrollo Web, Branding y Gestión Administrativa. ¡Avanzamos contigo hacia el éxito!" property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="es_LA" property="og:locale"/>
+<meta content="https://geek.bo/" property="og:url"/>
+<meta content="https://geek.bo/images/logo-compartir.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="@soy.geek.bo" name="twitter:site"/>
+<meta content="https://geek.bo/images/logo-compartir.png" name="twitter:image"/>
+<script id="organization-schema" type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Geek",
+      "url": "https://geek.bo/",
+      "logo": "https://geek.bo/images/logo.png", 
+      "description": "Consultoría multidisciplinaria que integra estrategia comercial, gestión administrativa y transformación digital.",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+591-67540115",
+        "contactType": "customer service"
+      },
+      "sameAs": [
+        "https://www.facebook.com/GeekUser",
+        "https://www.instagram.com/soy.geek.bo/"
+      ]
+    }
+    </script>
+<!-- V20.0.0: storytelling nativo (sin GSAP/WebGL). Ventana Figma + tarjetas v19. -->
+<link rel="preconnect" href="https://cdn.tailwindcss.com"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="preconnect" href="https://gos.geek.bo" crossorigin/>
+<link rel="dns-prefetch" href="//pink-buffalo-933522.hostingersite.com"/>
+<link href="css/geek-home.v19.10.2.css?v=20.3.3" rel="stylesheet"/>
+<link href="css/reviews.v20.3.1.css?v=20.3.1" rel="stylesheet"/>
+<link href="css/reviews-mobile.v20.3.1.css?v=20.3.1" rel="stylesheet"/>
+<link href="css/geek-story.v20.css?v=20.3.2" rel="stylesheet"/>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&amp;display=swap"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'"/>
+<noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&amp;display=swap" rel="stylesheet"/></noscript>
+<meta content="Geek | Consultoría Digital, Coaching y Desarrollo Web" name="twitter:title"/><meta content="Geek: Consultoría Digital y Coaching de Negocios en Bolivia. Estrategia, Desarrollo Web, Branding y Gestión Administrativa." name="twitter:description"/></head>
+<body>
+<div class="geek-page-progress" aria-hidden="true"><span class="geek-page-progress-bar"></span></div>
+
+<header class="main-header">
+<a class="logo-container" href="/#inicio">
+<div class="logo-text-wrapper">
+<img alt="Logo de la empresa" class="logo-light" data-i18n-alt="alt.logoLight" src="images/logo.png" width="1080" height="428"/>
+<img alt="Logo de la empresa (modo oscuro)" class="logo-dark" data-i18n-alt="alt.logoDark" src="images/logo_blanco.png" width="1600" height="621"/>
+</div>
+</a>
+<div class="theme-controls">
+<button aria-label="Cambiar Modo Oscuro" class="mode-toggle-btn" data-i18n-aria-label="aria.darkMode" id="dark-mode-toggle">
+<i class="fas fa-moon"></i>
+</button>
+<button aria-label="Cambiar región" class="region-toggle-btn" id="region-toggle" title="Cambiar región" type="button">
+<img alt="Bandera de Bolivia" id="region-flag-img" src="images/bol.png" width="432" height="287"/>
+<span class="region-flag-fallback hidden" id="region-flag-fallback">🇧🇴</span>
+</button>
+<button aria-label="Ver Carrito de Cotización" class="mode-toggle-btn relative" data-i18n-aria-label="aria.cart" id="cart-toggle-btn">
+<i class="fas fa-shopping-cart"></i>
+<span class="absolute top-0 right-0 inline-flex items-center justify-center px-2 py-1 text-xs font-bold leading-none text-red-100 transform translate-x-1/2 -translate-y-1/2 bg-red-600 rounded-full hidden" id="cart-count">0</span>
+</button>
+</div>
+<button aria-label="Abrir menú" class="burger-menu" data-i18n-aria-label="aria.menu">
+<span class="burger-line"></span>
+<span class="burger-line"></span>
+<span class="burger-line"></span>
+</button>
+<nav class="main-nav" id="main-nav">
+<ul>
+<li><a data-i18n="nav.home" href="/#inicio">Inicio</a></li>
+<li><a data-i18n="nav.about" href="/#quienes-somos">¿Quiénes Somos?</a></li>
+<li><a data-i18n="nav.services" href="catalogo.html">Servicios</a></li>
+<li><a data-i18n="nav.reviews" href="resenas.html">Reseñas</a></li>
+<li><a data-i18n="nav.contact" href="/#contactanos">Contáctanos</a></li>
+</ul>
+</nav>
+</header>
+<section class="geek-hero" id="inicio">
+    <div class="geek-hero-gradient" aria-hidden="true"></div>
+    <div class="geek-hero-orb geek-hero-orb-one" aria-hidden="true"></div>
+    <div class="geek-hero-orb geek-hero-orb-two" aria-hidden="true"></div>
+
+    <div class="geek-hero-inner max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="geek-hero-copy">
+            <span class="geek-hero-kicker" data-i18n="hero.kicker">Consultoría multidisciplinaria para crecer</span>
+            <h1 class="geek-hero-title" data-i18n-html="hero.title">
+                Impulsamos el <span class="text-primary">crecimiento</span> de tu negocio con estrategia, gestión y tecnología.
+            </h1>
+            <p class="geek-hero-description" data-i18n="hero.description">
+                Conectamos estrategia comercial, gestión administrativa y transformación digital en un sistema simple, práctico y medible para que tu empresa avance con claridad.
+            </p>
+
+            <div class="geek-hero-actions">
+                <a href="catalogo.html" class="geek-hero-btn geek-hero-btn-primary" data-i18n="hero.cta">Ver soluciones</a>
+                <a href="#contactanos" class="geek-hero-btn geek-hero-btn-secondary" data-i18n="hero.ctaSecondary">Agendar consulta</a>
+            </div>
+
+            <div class="geek-hero-proof" aria-label="Enfoque de trabajo Geek">
+                <div class="geek-proof-item">
+                    <strong data-i18n="hero.proof1.number">3</strong>
+                    <span data-i18n="hero.proof1.label">pilares conectados</span>
+                </div>
+                <div class="geek-proof-item">
+                    <strong data-i18n="hero.proof2.number">+5</strong>
+                    <span data-i18n="hero.proof2.label">áreas de apoyo</span>
+                </div>
+                <div class="geek-proof-item">
+                    <strong data-i18n="hero.proof3.number">1</strong>
+                    <span data-i18n="hero.proof3.label">objetivo: crecer</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="geek-hero-image-wrap" aria-label="Equipo Geek trabajando en soluciones digitales">
+            <img src="images/trabajo_equipo.webp"
+                 srcset="images/optimized/trabajo-equipo-480.webp 480w, images/optimized/trabajo-equipo-768.webp 768w, images/trabajo_equipo.webp 1140w"
+                 sizes="(max-width: 720px) calc(100vw - 2rem), (max-width: 1180px) min(860px, calc(100vw - 4rem)), 48vw"
+                 width="1140"
+                 height="590"
+                 alt="Equipo Geek trabajando en soluciones digitales"
+                 data-i18n-alt="alt.heroImage"
+                 class="geek-hero-image"
+                 loading="eager"
+                 fetchpriority="high"
+                 decoding="async">
+        </div>
+    </div>
+</section>
+<section class="geek-services-story-section" id="servicios">
+    <!-- V15.2: storytelling colocado inmediatamente después del hero, sin encabezado clásico de servicios. -->
+    <div class="geek-story geek-story--v20" id="servicios-story" data-geek-story>
+        <div class="geek-story-progress" aria-hidden="true"><span data-story-progress-bar></span></div>
+        <div class="geek-story-track" data-geek-story-track>
+            <div class="geek-story-sticky">
+                <div class="geek-story-layout">
+                    <div class="geek-story-copy reveal">
+                        <p class="geek-story-eyebrow"><span></span> <b data-i18n="servicesStory.eyebrow">Servicios esenciales</b></p>
+                        <h3 data-i18n="servicesStory.title">De una necesidad puntual a una solución que impulsa tu negocio.</h3>
+                        <p data-i18n="servicesStory.description">
+                            Recorre los cinco servicios esenciales de Geek y descubre cómo marketing, gestión y tecnología se conectan para construir una solución a tu medida.
+                        </p>
+                        <div class="geek-story-scroll-cue" aria-hidden="true">
+                            <span></span>
+                            <small data-i18n="servicesStory.hint">Desplázate para explorar</small>
+                        </div>
+                    </div>
+
+                    <div class="geek-story-device-wrap reveal" data-story-device-wrap>
+                        <div class="geek-story-device" data-story-device>
+                            <i class="geek-story-bubble b1" aria-hidden="true"></i>
+                            <i class="geek-story-bubble b2" aria-hidden="true"></i>
+
+                            <div class="geek-story-window">
+                                <div class="geek-story-window-header" aria-hidden="true">
+                                    <span></span><span></span><span></span>
+                                    <i></i>
+                                </div>
+
+                                <div class="geek-story-core" data-story-core>
+                                    <div class="geek-story-wheel-stage" data-story-wheel aria-label="Servicios esenciales de Geek">
+                                        <div class="geek-story-wheel-meta">
+                                            <span class="geek-story-core-label" data-i18n="servicesStory.current">Servicio actual</span>
+                                            <span class="geek-story-counter" data-story-counter>01 / 05</span>
+                                        </div>
+
+                                        <div class="geek-story-templates" aria-hidden="true">
+                                        <a class="geek-story-card-view" data-story-card-view href="catalogo.html#/servicios/redes-sociales" aria-label="Más información: Redes Sociales">
+                                            <span class="geek-story-card-view-index" data-story-card-view-index>01</span>
+                                            <div class="geek-story-card-view-body">
+                                                <small data-story-card-view-category>Marketing digital</small>
+                                                <h4 data-story-card-view-title>Redes Sociales</h4>
+                                                <p data-story-card-view-desc>Diseñamos presencia digital, contenido y campañas para que tu negocio comunique mejor y genere más oportunidades.</p>
+                                                <span class="geek-story-card-view-more" data-story-card-view-more>Más información</span>
+                                            </div>
+                                            <span class="geek-story-card-view-media" data-story-card-view-media aria-hidden="true"></span>
+                                        </a>
+
+                                        <a class="geek-story-card is-active" data-story-card="0" data-accent="#5ff0c4" style="--card-img: url('/images/storytelling/redes-sociales-1200.webp');" href="catalogo.html#/servicios/redes-sociales" aria-label="Más información: Redes Sociales">
+                                            <span class="geek-story-card-index">01</span>
+                                            <div class="geek-story-card-body">
+                                                <small data-i18n="servicesStory.categoryMarketing">Marketing digital</small>
+                                                <h4 data-story-card-title data-i18n="servicesStory.service1.title">Redes Sociales</h4>
+                                                <p data-i18n="servicesStory.service1.desc">Diseñamos presencia digital, contenido y campañas para que tu negocio comunique mejor y genere más oportunidades.</p>
+                                                <span class="geek-story-more-link" data-i18n="servicesStory.moreInfo">Más información</span>
+                                            </div>
+                                            <span class="geek-story-card-media" aria-hidden="true"></span>
+                                        </a>
+
+                                        <a class="geek-story-card" data-story-card="1" data-accent="#8ef3a8" style="--card-img: url('/images/storytelling/gestion-comercial-1200.webp');" href="catalogo.html#/servicios/gestion-comercial" aria-label="Más información: Gestión Comercial">
+                                            <span class="geek-story-card-index">02</span>
+                                            <div class="geek-story-card-body">
+                                                <small data-i18n="servicesStory.categoryGrowth">Crecimiento comercial</small>
+                                                <h4 data-story-card-title data-i18n="servicesStory.service2.title">Gestión Comercial</h4>
+                                                <p data-i18n="servicesStory.service2.desc">Ordenamos tu proceso de ventas, seguimiento de clientes y oportunidades para convertir mejor cada contacto.</p>
+                                                <span class="geek-story-more-link" data-i18n="servicesStory.moreInfo">Más información</span>
+                                            </div>
+                                            <span class="geek-story-card-media" aria-hidden="true"></span>
+                                        </a>
+
+                                        <a class="geek-story-card" data-story-card="2" data-accent="#75e0d0" style="--card-img: url('/images/storytelling/gestion-procesos-1200.webp');" href="catalogo.html#/servicios/gestion-de-procesos" aria-label="Más información: Gestión de Procesos">
+                                            <span class="geek-story-card-index">03</span>
+                                            <div class="geek-story-card-body">
+                                                <small data-i18n="servicesStory.categoryOperations">Operaciones</small>
+                                                <h4 data-story-card-title data-i18n="servicesStory.service3.title">Gestión de Procesos</h4>
+                                                <p data-i18n="servicesStory.service3.desc">Mapeamos, simplificamos y mejoramos la forma en que tu equipo trabaja para reducir errores y cuellos de botella.</p>
+                                                <span class="geek-story-more-link" data-i18n="servicesStory.moreInfo">Más información</span>
+                                            </div>
+                                            <span class="geek-story-card-media" aria-hidden="true"></span>
+                                        </a>
+
+                                        <a class="geek-story-card" data-story-card="3" data-accent="#a7d99b" style="--card-img: url('/images/storytelling/gestion-administrativa-1200.webp');" href="catalogo.html#/servicios/gestion-administrativa" aria-label="Más información: Gestión Administrativa">
+                                            <span class="geek-story-card-index">04</span>
+                                            <div class="geek-story-card-body">
+                                                <small data-i18n="servicesStory.categoryControl">Control interno</small>
+                                                <h4 data-story-card-title data-i18n="servicesStory.service4.title">Gestión Administrativa</h4>
+                                                <p data-i18n="servicesStory.service4.desc">Creamos orden administrativo, registros, reportes e inventarios para que tomes decisiones con información confiable.</p>
+                                                <span class="geek-story-more-link" data-i18n="servicesStory.moreInfo">Más información</span>
+                                            </div>
+                                            <span class="geek-story-card-media" aria-hidden="true"></span>
+                                        </a>
+
+                                        <a class="geek-story-card" data-story-card="4" data-accent="#63d8ef" style="--card-img: url('/images/storytelling/tecnologia-1200.webp');" href="catalogo.html#/servicios/tecnologia" aria-label="Más información: Tecnología">
+                                            <span class="geek-story-card-index">05</span>
+                                            <div class="geek-story-card-body">
+                                                <small data-i18n="servicesStory.categoryTechnology">Tecnología aplicada</small>
+                                                <h4 data-story-card-title data-i18n="servicesStory.service5.title">Tecnología</h4>
+                                                <p data-i18n="servicesStory.service5.desc">Implementamos herramientas digitales, automatizaciones, formularios y soluciones web que conectan tu operación con tus objetivos.</p>
+                                                <span class="geek-story-more-link" data-i18n="servicesStory.moreInfo">Más información</span>
+                                            </div>
+                                            <span class="geek-story-card-media" aria-hidden="true"></span>
+                                        </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <span class="geek-story-axis" aria-hidden="true"><i data-story-axis></i></span>
+                            </div>
+
+                            <div class="geek-story-flow" role="tablist" aria-label="Servicios esenciales de Geek">
+                                <button type="button" class="geek-story-pill is-active" data-story-step="0" data-title-key="servicesStory.service1.title" data-desc-key="servicesStory.service1.desc" data-accent="#5ff0c4" data-detail-url="catalogo.html#/servicios/redes-sociales" role="tab" aria-selected="true">
+                                    <span data-i18n="servicesStory.service1.title">Redes Sociales</span>
+                                </button>
+                                <button type="button" class="geek-story-pill" data-story-step="1" data-title-key="servicesStory.service2.title" data-desc-key="servicesStory.service2.desc" data-accent="#8ef3a8" data-detail-url="catalogo.html#/servicios/gestion-comercial" role="tab" aria-selected="false">
+                                    <span data-i18n="servicesStory.service2.title">Gestión Comercial</span>
+                                </button>
+                                <button type="button" class="geek-story-pill" data-story-step="2" data-title-key="servicesStory.service3.title" data-desc-key="servicesStory.service3.desc" data-accent="#75e0d0" data-detail-url="catalogo.html#/servicios/gestion-de-procesos" role="tab" aria-selected="false">
+                                    <span data-i18n="servicesStory.service3.title">Gestión de Procesos</span>
+                                </button>
+                                <button type="button" class="geek-story-pill" data-story-step="3" data-title-key="servicesStory.service4.title" data-desc-key="servicesStory.service4.desc" data-accent="#a7d99b" data-detail-url="catalogo.html#/servicios/gestion-administrativa" role="tab" aria-selected="false">
+                                    <span data-i18n="servicesStory.service4.title">Gestión Administrativa</span>
+                                </button>
+                                <button type="button" class="geek-story-pill" data-story-step="4" data-title-key="servicesStory.service5.title" data-desc-key="servicesStory.service5.desc" data-accent="#63d8ef" data-detail-url="catalogo.html#/servicios/tecnologia" role="tab" aria-selected="false">
+                                    <span data-i18n="servicesStory.service5.title">Tecnología</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="geek-story-mobile" aria-label="Servicios esenciales de Geek en formato móvil">
+        <div class="geek-story-mobile-intro">
+            <h3 data-i18n="servicesStory.title">De una necesidad puntual a una solución que impulsa tu negocio.</h3>
+            <p data-i18n="servicesStory.description">
+                Recorre los cinco servicios esenciales de Geek y descubre cómo marketing, gestión y tecnología se conectan para construir una solución a tu medida.
+            </p>
+            <small class="geek-story-mobile-hint" data-i18n="servicesStory.hint">Desplázate para explorar</small>
+        </div>
+
+        <div class="geek-story-mobile-track" data-mobile-story-track>
+            <a class="geek-story-mobile-card" href="catalogo.html#/servicios/redes-sociales" data-mobile-story-card aria-label="Más información sobre Redes Sociales">
+                <div class="geek-story-mobile-card-top">
+                    <span class="geek-story-mobile-index">01 / 05</span>
+                    <small data-i18n="servicesStory.categoryMarketing">Marketing digital</small>
+                </div>
+                <img src="images/storytelling/redes-sociales-1200.webp" alt="" loading="lazy" decoding="async">
+                <div class="geek-story-mobile-card-body">
+                    <h4 data-i18n="servicesStory.service1.title">Redes Sociales</h4>
+                    <p data-i18n="servicesStory.service1.desc">Diseñamos presencia digital, contenido y campañas para que tu negocio comunique mejor y genere más oportunidades.</p>
+                    <span data-i18n="servicesStory.moreInfo">Más información</span>
+                </div>
+            </a>
+
+            <a class="geek-story-mobile-card" href="catalogo.html#/servicios/gestion-comercial" data-mobile-story-card aria-label="Más información sobre Gestión Comercial">
+                <div class="geek-story-mobile-card-top">
+                    <span class="geek-story-mobile-index">02 / 05</span>
+                    <small data-i18n="servicesStory.categoryGrowth">Crecimiento comercial</small>
+                </div>
+                <img src="images/storytelling/gestion-comercial-1200.webp" alt="" loading="lazy" decoding="async">
+                <div class="geek-story-mobile-card-body">
+                    <h4 data-i18n="servicesStory.service2.title">Gestión Comercial</h4>
+                    <p data-i18n="servicesStory.service2.desc">Ordenamos tu proceso de ventas, seguimiento de clientes y oportunidades para convertir mejor cada contacto.</p>
+                    <span data-i18n="servicesStory.moreInfo">Más información</span>
+                </div>
+            </a>
+
+            <a class="geek-story-mobile-card" href="catalogo.html#/servicios/gestion-de-procesos" data-mobile-story-card aria-label="Más información sobre Gestión de Procesos">
+                <div class="geek-story-mobile-card-top">
+                    <span class="geek-story-mobile-index">03 / 05</span>
+                    <small data-i18n="servicesStory.categoryOperations">Operaciones</small>
+                </div>
+                <img src="images/storytelling/gestion-procesos-1200.webp" alt="" loading="lazy" decoding="async">
+                <div class="geek-story-mobile-card-body">
+                    <h4 data-i18n="servicesStory.service3.title">Gestión de Procesos</h4>
+                    <p data-i18n="servicesStory.service3.desc">Mapeamos, simplificamos y mejoramos la forma en que tu equipo trabaja para reducir errores y cuellos de botella.</p>
+                    <span data-i18n="servicesStory.moreInfo">Más información</span>
+                </div>
+            </a>
+
+            <a class="geek-story-mobile-card" href="catalogo.html#/servicios/gestion-administrativa" data-mobile-story-card aria-label="Más información sobre Gestión Administrativa">
+                <div class="geek-story-mobile-card-top">
+                    <span class="geek-story-mobile-index">04 / 05</span>
+                    <small data-i18n="servicesStory.categoryControl">Control interno</small>
+                </div>
+                <img src="images/storytelling/gestion-administrativa-1200.webp" alt="" loading="lazy" decoding="async">
+                <div class="geek-story-mobile-card-body">
+                    <h4 data-i18n="servicesStory.service4.title">Gestión Administrativa</h4>
+                    <p data-i18n="servicesStory.service4.desc">Creamos orden administrativo, registros, reportes e inventarios para que tomes decisiones con información confiable.</p>
+                    <span data-i18n="servicesStory.moreInfo">Más información</span>
+                </div>
+            </a>
+
+            <a class="geek-story-mobile-card" href="catalogo.html#/servicios/tecnologia" data-mobile-story-card aria-label="Más información sobre Tecnología">
+                <div class="geek-story-mobile-card-top">
+                    <span class="geek-story-mobile-index">05 / 05</span>
+                    <small data-i18n="servicesStory.categoryTechnology">Tecnología aplicada</small>
+                </div>
+                <img src="images/storytelling/tecnologia-1200.webp" alt="" loading="lazy" decoding="async">
+                <div class="geek-story-mobile-card-body">
+                    <h4 data-i18n="servicesStory.service5.title">Tecnología</h4>
+                    <p data-i18n="servicesStory.service5.desc">Implementamos herramientas digitales, automatizaciones, formularios y soluciones web que conectan tu operación con tus objetivos.</p>
+                    <span data-i18n="servicesStory.moreInfo">Más información</span>
+                </div>
+            </a>
+        </div>
+
+        <div class="geek-story-mobile-dots" data-mobile-story-dots aria-hidden="true">
+            <span class="is-active"></span><span></span><span></span><span></span><span></span>
+        </div>
+        <p class="geek-story-mobile-swipe" aria-hidden="true">← &nbsp; Desliza para explorar &nbsp; →</p>
+    </div>
+</section>
+<section class="py-20 md:py-28 bg-gray-50" id="quienes-somos">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-4xl mx-auto reveal">
+<h2 class="text-4xl font-extrabold text-gray-900" data-i18n-html="about.title">
+                    Nuestra Misión: <span class="text-primary">Construir Éxito Digital en Equipo</span>
+</h2>
+<p class="mt-4 text-xl text-gray-600" data-i18n="about.description">
+                    Somos una consultora multidisciplinaria que acompaña a profesionales y empresas en su crecimiento,
+                    integrando estrategia comercial, gestión administrativa y transformación digital con soluciones
+                    creativas, prácticas y medibles.
+                </p>
+</div>
+
+<div class="mobile-mission-experience" data-mobile-mission>
+    <div class="mobile-mission-copy">
+        <span class="mobile-mission-eyebrow" data-i18n="mobileMission.eyebrow">UN SOLO EQUIPO</span>
+        <h3 data-i18n-html="mobileMission.headline">
+            Estrategia, gestión y tecnología.<br><span>Conectadas para crecer.</span>
+        </h3>
+        <p data-i18n="mobileMission.summary">
+            Integramos lo que tu negocio necesita en una ruta clara, práctica y medible.
+        </p>
+    </div>
+
+    <div class="mobile-mission-visual" aria-hidden="true">
+        <span class="mobile-mission-orbit orbit-a"></span>
+        <span class="mobile-mission-orbit orbit-b"></span>
+
+        <span class="mobile-mission-float float-strategy" data-i18n="mobileMission.float1">Estrategia</span>
+        <span class="mobile-mission-float float-management" data-i18n="mobileMission.float2">Gestión</span>
+        <span class="mobile-mission-float float-tech" data-i18n="mobileMission.float3">Tecnología</span>
+        <span class="mobile-mission-float float-measurement" data-i18n="mobileMission.float4">Medición</span>
+
+        <div class="mobile-mission-core">
+            <img src="images/apple-touch-icon.png" alt="">
+            <small>GEEK</small>
+            <strong data-i18n="mobileMission.core">Acompaña, conecta y mide</strong>
+        </div>
+    </div>
+
+    <div class="mobile-mission-actions">
+        <a href="catalogo.html" class="mobile-mission-primary" data-i18n="mobileMission.ctaPrimary">Explorar servicios</a>
+        <a href="#contactanos" class="mobile-mission-secondary" data-i18n="mobileMission.ctaSecondary">Agendar consulta</a>
+    </div>
+</div>
+
+<div class="mission-growth-board reveal" aria-label="Misión Geek orientada al crecimiento del cliente">
+    <div class="mission-growth-orbit mission-growth-orbit-one" aria-hidden="true"></div>
+    <div class="mission-growth-orbit mission-growth-orbit-two" aria-hidden="true"></div>
+
+    <div class="mission-growth-head">
+        <span class="mission-growth-badge" data-i18n="mission.panel.eyebrow">Destino</span>
+        <h3 data-i18n="mission.panel.title">Crecimiento del cliente</h3>
+        <span class="mission-growth-title-line" aria-hidden="true"></span>
+        <p data-i18n="mission.panel.subtitle">Impulsamos cada etapa de tu negocio para que crezcas con claridad, eficiencia y resultados medibles.</p>
+    </div>
+
+    <div class="mission-growth-map">
+        <svg class="mission-growth-lines" viewBox="0 0 1000 360" fill="none" aria-hidden="true">
+            <path class="mission-line mission-line-green" d="M500 92 C365 122 260 174 168 246" />
+            <path class="mission-line mission-line-blue" d="M500 112 C500 166 500 205 500 246" />
+            <path class="mission-line mission-line-purple" d="M500 92 C635 122 740 174 832 246" />
+            <path class="mission-line mission-line-soft" d="M158 313 C305 360 689 360 842 313" />
+        </svg>
+
+        <div class="mission-growth-core">
+            <span class="mission-growth-core-aura" aria-hidden="true"></span>
+            <span class="mission-core-mark" aria-hidden="true">
+    <img src="/images/apple-touch-icon.png" alt="" class="mission-core-logo">
+            </span>
+            <small data-i18n="mission.panel.coreBrand">GEEK</small>
+            <strong data-i18n="mission.panel.coreText">Acompaña, conecta y mide</strong>
+        </div>
+
+        <div class="mission-growth-cards">
+            <article class="mission-growth-card mission-growth-card-one">
+                <span class="mission-card-number">01</span>
+                <div class="mission-card-icon mission-card-icon-green" aria-hidden="true">
+                    <svg viewBox="0 0 48 48" fill="none">
+                        <circle cx="24" cy="24" r="15" stroke="currentColor" stroke-width="3"/>
+                        <circle cx="24" cy="24" r="6" stroke="currentColor" stroke-width="3"/>
+                        <path d="M30 18L40 8M33 8h7v7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div class="mission-card-copy">
+                    <h4 data-i18n="mission.card1.title">Estrategia comercial</h4>
+                    <span class="mission-card-accent" aria-hidden="true"></span>
+                    <p data-i18n="mission.card1.desc">Definimos el camino para atraer, convertir y fidelizar a tus clientes.</p>
+                </div>
+            </article>
+
+            <article class="mission-growth-card mission-growth-card-two">
+                <span class="mission-card-number">02</span>
+                <div class="mission-card-icon mission-card-icon-blue" aria-hidden="true">
+                    <svg viewBox="0 0 48 48" fill="none">
+                        <rect x="12" y="10" width="24" height="30" rx="5" stroke="currentColor" stroke-width="3"/>
+                        <path d="M19 16h10M18 24h3M26 24h5M18 31h3M26 31h5" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M20 9c.8-2.4 2.1-3.5 4-3.5s3.2 1.1 4 3.5" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div class="mission-card-copy">
+                    <h4 data-i18n="mission.card2.title">Gestión administrativa</h4>
+                    <span class="mission-card-accent" aria-hidden="true"></span>
+                    <p data-i18n="mission.card2.desc">Optimizamos procesos, organizamos tu información y te ayudamos a tomar mejores decisiones.</p>
+                </div>
+            </article>
+
+            <article class="mission-growth-card mission-growth-card-three">
+                <span class="mission-card-number">03</span>
+                <div class="mission-card-icon mission-card-icon-purple" aria-hidden="true">
+                    <svg viewBox="0 0 48 48" fill="none">
+                        <path d="M25 34l-9 5 5-9M17 28L10 25l7-7M30 31l7 7 3-10" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M18 30c5.5 0 14-7.5 18-18 1-2.7-.3-4-3-3-10.5 4-18 12.5-18 18 0 1.7 1.3 3 3 3z" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="29" cy="18" r="2.5" fill="currentColor"/>
+                    </svg>
+                </div>
+                <div class="mission-card-copy">
+                    <h4 data-i18n="mission.card3.title">Transformación digital</h4>
+                    <span class="mission-card-accent" aria-hidden="true"></span>
+                    <p data-i18n="mission.card3.desc">Llevamos tu empresa al siguiente nivel con tecnología, innovación y herramientas útiles.</p>
+                </div>
+            </article>
+        </div>
+    </div>
+
+    <div class="mission-growth-chipbar" aria-label="Capacidades Geek">
+        <span><b>⌕</b><em data-i18n="hero.visual.chip1">Diagnóstico</em></span>
+        <span><b>↗</b><em data-i18n="hero.visual.chip2">Ventas</em></span>
+        <span><b>⚙</b><em data-i18n="hero.visual.chip3">Procesos</em></span>
+        <span><b>□</b><em data-i18n="hero.visual.chip4">Contenido</em></span>
+        <span><b>◎</b><em data-i18n="hero.visual.chip5">Web</em></span>
+        <span><b>⌘</b><em data-i18n="hero.visual.chip6">Automatización</em></span>
+        <span><b>◔</b><em data-i18n="hero.visual.chip7">Medición</em></span>
+    </div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 md:py-28 bg-gray-50" id="resenas">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-4xl mx-auto reveal">
+<h2 class="text-4xl font-extrabold text-gray-900" data-i18n-html="reviews.title">
+                    Nuestros Clientes lo <span class="text-primary">Confirman</span>
+</h2>
+<p class="mt-4 text-xl" data-i18n="reviews.subtitle">
+                    El 98% de nuestros clientes repiten sus proyectos con nosotros. Tu satisfacción es nuestra métrica
+                    más importante.
+                </p>
+<div class="reviews-section-actions">
+<button class="reviews-open-form" id="reviews-open-form" type="button">Déjanos tus comentarios</button>
+<a class="reviews-all-link" id="reviews-all-link" href="resenas.html">Ver todas las reseñas</a>
+</div>
+</div>
+
+<div class="reviews-carousel reveal" aria-label="Carrusel de reseñas">
+<button class="reviews-carousel-arrow reviews-carousel-prev" id="reviews-prev" type="button" aria-label="Reseñas anteriores">‹</button>
+<div class="testimonials-grid" id="reviews-track">
+<article class="testimonial-grid-card">
+<div class="testimonial-grid-header">
+<div class="testimonial-grid-profile">
+<img alt="Avatar de Dr. Luis Paredes" class="testimonial-avatar" data-i18n-alt="alt.luis" src="images/luis.webp"/>
+<div>
+<p class="testimonial-name">Dr. Luis Paredes</p>
+<p class="testimonial-role" data-i18n="reviews.card1.role">Comunicación médica digital</p>
+</div>
+</div>
+<div aria-label="Calificación de 5 estrellas" class="testimonial-stars" data-i18n-aria-label="aria.fiveStars">★★★★★</div>
+</div>
+<div class="review-text-container" id="review-text-0">
+<p class="review-text" data-i18n="reviews.card1.text">
+                            "Geek transformó la forma en que comunico información médica. Me ayudaron a convertir
+                            conceptos complejos en contenido claro y atractivo para redes y a lanzar una serie de videos
+                            educativos. El engagement creció, recibí más consultas y ahora mis publicaciones llegan a
+                            audiencias que antes no alcanzaba. Profesionalismo, respeto por el contenido técnico y
+                            creatividad: una combinación perfecta. Gracias a ellos mi canal ya es una referencia local
+                            en salud preventiva."
+                        </p>
+<button class="toggle-btn" data-i18n="common.showMore" data-target="review-text-0" type="button">Mostrar más</button>
+</div>
+</article>
+<article class="testimonial-grid-card">
+<div class="testimonial-grid-header">
+<div class="testimonial-grid-profile">
+<img alt="Avatar de Julia Ramirez" class="testimonial-avatar" data-i18n-alt="alt.julia" src="images/julia.webp"/>
+<div>
+<p class="testimonial-name">Julia Ramirez</p>
+<p class="testimonial-role" data-i18n="reviews.card2.role">Coaching de vida</p>
+</div>
+</div>
+<div aria-label="Calificación de 5 estrellas" class="testimonial-stars" data-i18n-aria-label="aria.fiveStars">★★★★★</div>
+</div>
+<div class="review-text-container" id="review-text-1">
+<p class="review-text" data-i18n="reviews.card2.text">
+                            "Gracias al coaching de vida con Geek, logré organizar mis metas personales y profesionales
+                            de manera clara. Sus sesiones me ayudaron a tomar decisiones con seguridad, superar bloqueos
+                            y ganar confianza en mí misma. Ahora siento que avanzo con propósito y equilibrio en cada
+                            aspecto de mi vida."
+                        </p>
+<button class="toggle-btn" data-i18n="common.showMore" data-target="review-text-1" type="button">Mostrar más</button>
+</div>
+</article>
+<article class="testimonial-grid-card">
+<div class="testimonial-grid-header">
+<div class="testimonial-grid-profile">
+<img alt="Avatar de María Gomez" class="testimonial-avatar" data-i18n-alt="alt.maria" src="images/maria.webp"/>
+<div>
+<p class="testimonial-name">María Gomez</p>
+<p class="testimonial-role" data-i18n="reviews.card3.role">Propietaria de Tienda de Abarrotes</p>
+</div>
+</div>
+<div aria-label="Calificación de 5 estrellas" class="testimonial-stars" data-i18n-aria-label="aria.fiveStars">★★★★★</div>
+</div>
+<div class="review-text-container" id="review-text-2">
+<p class="review-text" data-i18n="reviews.card3.text">
+                            "Antes de trabajar con Geek mi tienda era una más entre muchas; no sabíamos cómo
+                            diferenciarnos ni cómo vender online. El equipo de Geek nos ayudó con branding, fotos de
+                            producto y una estrategia sencilla de redes. En tres meses nuestras ventas por pedidos a
+                            domicilio aumentaron notablemente y los clientes empezaron a reconocer la marca. Lo que más
+                            valoro fue su enfoque práctico: acciones pequeñas y medibles que dieron resultados reales.
+                            Recomiendo a Geek para quien quiere crecer sin complicaciones."
+                        </p>
+<button class="toggle-btn" data-i18n="common.showMore" data-target="review-text-2" type="button">Mostrar más</button>
+</div>
+</article>
+</div>
+<button class="reviews-carousel-arrow reviews-carousel-next" id="reviews-next" type="button" aria-label="Más reseñas">›</button>
+</div>
+<div class="reviews-dots" id="reviews-dots" aria-label="Páginas de reseñas"></div>
+</div>
+
+<div class="review-modal hidden" id="review-modal" role="dialog" aria-modal="true" aria-labelledby="review-modal-title">
+<div class="review-modal-dialog">
+<button class="review-modal-close" id="review-modal-close" type="button" aria-label="Cerrar">×</button>
+<div class="review-modal-head">
+<span class="review-modal-kicker">GEEK</span>
+<h3 id="review-modal-title">Comparte tu experiencia con Geek</h3>
+<p id="review-modal-subtitle">Tu opinión ayuda a otras personas a conocernos mejor.</p>
+</div>
+<form id="review-form" class="review-form" novalidate>
+<div class="review-form-grid">
+<label><span id="review-label-name">Nombre *</span><input name="full_name" type="text" maxlength="100" autocomplete="name" required /></label>
+<label><span id="review-label-role">Rol en la empresa / negocio *</span><input name="role" type="text" maxlength="140" required /></label>
+<label class="review-form-full review-photo-field"><span id="review-label-photo">Foto de perfil *</span>
+<div class="review-photo-control"><img class="review-photo-preview is-empty" id="review-photo-preview" alt="Vista previa de foto de perfil"/><div><input id="review-photo" name="photo" type="file" accept="image/jpeg,image/png,image/webp" required/><small id="review-photo-help">JPG, PNG o WEBP. La imagen se optimiza antes de enviarse.</small></div></div>
+</label>
+<div class="review-form-full review-rating-field"><span id="review-label-rating">Puntuación *</span><div class="review-stars-input" role="radiogroup" aria-label="Puntuación de la reseña">
+<button class="review-star-button" type="button" data-rating="1" aria-label="1 estrella">★</button><button class="review-star-button" type="button" data-rating="2" aria-label="2 estrellas">★</button><button class="review-star-button" type="button" data-rating="3" aria-label="3 estrellas">★</button><button class="review-star-button" type="button" data-rating="4" aria-label="4 estrellas">★</button><button class="review-star-button" type="button" data-rating="5" aria-label="5 estrellas">★</button>
+<input id="review-rating" name="rating" type="hidden" required/>
+</div></div>
+<label class="review-form-full review-text-field"><span id="review-label-text">Tu reseña *</span><textarea name="review_text" rows="5" maxlength="500" minlength="15" placeholder="Cuéntanos tu experiencia con Geek…" required></textarea><small id="review-char-count">0 / 500</small></label>
+<label class="review-honeypot" aria-hidden="true"><span>Sitio web</span><input name="website" tabindex="-1" autocomplete="off" /></label>
+</div>
+
+<fieldset class="review-verification-channel">
+<legend id="review-verify-title">¿Cómo deseas verificar tu reseña?</legend>
+<div class="review-channel-options">
+<label class="review-channel-option" id="review-channel-whatsapp-wrap"><input type="radio" name="review_verification_channel" value="WHATSAPP" checked/><span class="review-channel-icon"><i class="fab fa-whatsapp"></i></span><span><strong id="review-channel-whatsapp-title">WhatsApp</strong><small id="review-channel-whatsapp-help">Envía un mensaje preparado desde tu número.</small></span></label>
+<label class="review-channel-option" id="review-channel-email-wrap"><input type="radio" name="review_verification_channel" value="EMAIL"/><span class="review-channel-icon"><i class="fas fa-envelope"></i></span><span><strong id="review-channel-email-title">Correo electrónico</strong><small id="review-channel-email-help">Recibe un código de 6 dígitos.</small></span></label>
+</div>
+</fieldset>
+
+<div class="review-form-grid review-contact-grid">
+<label id="review-phone-field"><span id="review-phone-label">WhatsApp o teléfono *</span><input id="review-phone" name="phone" type="tel" autocomplete="tel" maxlength="40" placeholder="+591 7XXXXXXX" /></label>
+<label class="hidden" id="review-email-field"><span id="review-email-label">Correo electrónico *</span><input id="review-email" name="email" type="email" autocomplete="email" maxlength="191" /></label>
+</div>
+
+<div class="review-verification-panel hidden" id="review-email-verification">
+<div><strong id="review-email-title">Verifica tu correo</strong><p id="review-email-message">Introduce el código de 6 dígitos que enviamos a tu correo.</p></div>
+<div class="review-code-row"><input id="review-email-code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}" placeholder="000000"/><button id="review-email-resend" type="button">Reenviar código</button></div>
+</div>
+
+<div class="review-verification-panel hidden" id="review-whatsapp-verification">
+<div><strong id="review-whatsapp-title">Verifica tu WhatsApp</strong><p id="review-whatsapp-status">Abre WhatsApp, envía el mensaje preparado y vuelve a esta página.</p></div>
+<a class="review-whatsapp-open" id="review-whatsapp-open" href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i><span>Abrir WhatsApp y enviar mensaje</span></a>
+<div class="review-whatsapp-waiting" id="review-whatsapp-waiting"><span class="review-spinner"></span><span>Esperando tu mensaje de WhatsApp…</span></div>
+<button class="review-secondary-button" id="review-whatsapp-restart" type="button">Generar un nuevo enlace</button>
+</div>
+
+<label class="review-consent"><input name="consent" type="checkbox" required/><span id="review-consent-text">Autorizo a GEEK a publicar esta reseña y mi foto de perfil en geek.bo.</span></label>
+<p class="review-form-status" id="review-form-status" aria-live="polite"></p>
+<button class="review-submit" id="review-submit" type="submit">Verificar por WhatsApp</button>
+</form>
+</div>
+</div>
+</section>
+<section class="py-20 md:py-28 bg-teal-custom" id="contactanos">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+<h2 class="text-4xl font-extrabold reveal" data-i18n-html="contact.title">
+                Agenda tu <span class="text-secondary">Consulta Gratuita</span>
+</h2>
+<p class="mt-4 text-xl mb-12 opacity-90 reveal" data-i18n="contact.subtitle">
+                Reserva una sesión estratégica gratuita con nuestro equipo.
+            </p>
+<div class="max-w-6xl mx-auto reveal">
+<div class="contact-card card-booking p-8">
+<h3 class="text-3xl font-bold text-primary mb-4" data-i18n="contact.cardTitle">Agenda una reunión con GEEK</h3>
+<p class="text-gray-600 mb-6" data-i18n="contact.cardDesc">Consulta la disponibilidad real del equipo y solicita un horario. Tus datos serán revisados por un asesor antes de confirmar la reunión.</p>
+<div class="geek-booking" id="geek-booking" aria-live="polite">
+  <div class="geek-booking-loading" id="geek-booking-loading">Cargando horarios disponibles…</div>
+  <div class="geek-booking-error hidden" id="geek-booking-error"></div>
+  <div class="geek-booking-main hidden" id="geek-booking-main">
+    <div class="geek-booking-grid">
+      <section class="geek-booking-calendar" aria-label="Calendario de disponibilidad">
+        <div class="geek-booking-month-head">
+          <button id="geek-booking-prev" class="geek-booking-nav" type="button" aria-label="Mes anterior">‹</button>
+          <strong id="geek-booking-month">Mes</strong>
+          <button id="geek-booking-next" class="geek-booking-nav" type="button" aria-label="Mes siguiente">›</button>
+        </div>
+        <div class="geek-booking-weekdays" aria-hidden="true"><span>Lun</span><span>Mar</span><span>Mié</span><span>Jue</span><span>Vie</span><span>Sáb</span><span>Dom</span></div>
+        <div class="geek-booking-days" id="geek-booking-days"></div>
+        <div class="geek-booking-timezone-note" id="geek-booking-timezone-note">Zona horaria: Bolivia (GMT-4)</div>
+      </section>
+      <section class="geek-booking-slots">
+        <div class="geek-booking-panel-head">
+          <h4 id="geek-booking-slots-title">Selecciona un día</h4>
+          <p id="geek-booking-slots-help">Para comenzar, selecciona un día de tu preferencia.</p>
+        </div>
+        <div class="geek-booking-slot-list" id="geek-booking-slots"></div>
+      </section>
+    </div>
+    <form id="geek-booking-form" class="geek-booking-form hidden" novalidate>
+      <div class="geek-booking-form-head">
+        <div><span>Horario seleccionado</span><strong id="geek-booking-selection">—</strong></div>
+        <button id="geek-booking-change" type="button">Cambiar</button>
+      </div>
+      <div class="geek-booking-fields">
+        <label><span>Nombre completo *</span><input name="full_name" autocomplete="name" maxlength="191" required /></label>
+        <label><span id="geek-booking-phone-label">WhatsApp o teléfono</span><input id="geek-booking-phone" name="phone" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="+591 7XXXXXXX" /></label>
+        <label><span id="geek-booking-email-label">Correo electrónico</span><input id="geek-booking-email" name="email" type="email" autocomplete="email" maxlength="191" /></label>
+        <label><span>Empresa</span><input name="company" autocomplete="organization" maxlength="191" /></label>
+        <label class="geek-booking-full"><span>Servicio o motivo de interés *</span><select name="service_interest" required><option value="">Selecciona una opción</option></select></label>
+        <label class="geek-booking-full"><span>Comentario breve</span><textarea name="notes" maxlength="2000" rows="3" placeholder="Cuéntanos brevemente qué necesitas."></textarea></label>
+        <label class="geek-booking-honeypot" aria-hidden="true"><span>Sitio web</span><input name="website" tabindex="-1" autocomplete="off" /></label>
+        <fieldset class="geek-booking-channel geek-booking-full" id="geek-booking-channel">
+          <legend id="geek-booking-channel-title">¿Cómo deseas verificar tu solicitud?</legend>
+          <div class="geek-booking-channel-options">
+            <label class="geek-booking-channel-option" id="geek-booking-channel-whatsapp">
+              <input type="radio" name="verification_channel" value="WHATSAPP" />
+              <span class="geek-booking-channel-icon" aria-hidden="true"><i class="fab fa-whatsapp"></i></span>
+              <span><strong>WhatsApp</strong><small>Envía un mensaje preparado. No necesitas copiar códigos.</small></span>
+            </label>
+            <label class="geek-booking-channel-option" id="geek-booking-channel-email">
+              <input type="radio" name="verification_channel" value="EMAIL" />
+              <span class="geek-booking-channel-icon" aria-hidden="true"><i class="fas fa-envelope"></i></span>
+              <span><strong>Correo electrónico</strong><small>Recibe un código de 6 dígitos.</small></span>
+            </label>
+          </div>
+        </fieldset>
+        <label class="geek-booking-consent geek-booking-full"><input name="consent" type="checkbox" required /><span>Autorizo a GEEK a utilizar estos datos para gestionar mi solicitud de reunión y contactarme en relación con los servicios consultados.</span></label>
+      </div>
+      <div class="geek-booking-whatsapp-verification hidden" id="geek-booking-whatsapp-verification" aria-live="polite">
+        <div class="geek-booking-verification-head">
+          <div><strong id="geek-booking-whatsapp-title">Verifica tu WhatsApp</strong><p id="geek-booking-whatsapp-status">Generaremos un mensaje seguro para que lo envíes desde tu número.</p></div>
+          <span class="geek-booking-verification-badge">Paso 2 de 2</span>
+        </div>
+        <a class="geek-booking-whatsapp-open" id="geek-booking-whatsapp-open" href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp" aria-hidden="true"></i><span>Abrir WhatsApp y enviar mensaje</span></a>
+        <div class="geek-booking-whatsapp-waiting" id="geek-booking-whatsapp-waiting"><span class="geek-booking-spinner" aria-hidden="true"></span><span>Esperando tu mensaje de WhatsApp…</span></div>
+        <button class="geek-booking-resend" id="geek-booking-whatsapp-restart" type="button">Generar un nuevo enlace</button>
+      </div>
+      <div class="geek-booking-verification hidden" id="geek-booking-verification" aria-live="polite">
+        <div class="geek-booking-verification-head">
+          <div><strong>Verifica tu correo</strong><p id="geek-booking-verification-message">Te enviaremos un código de 6 dígitos.</p></div>
+          <span class="geek-booking-verification-badge">Paso 2 de 2</span>
+        </div>
+        <label class="geek-booking-code-label"><span>Código de verificación</span><input id="geek-booking-code" name="verification_code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}" placeholder="000000" /></label>
+        <button class="geek-booking-resend" id="geek-booking-resend" type="button">Reenviar código</button>
+      </div>
+      <button class="geek-booking-submit" id="geek-booking-submit" type="submit">Enviar código de verificación</button>
+      <p class="geek-booking-form-note">Elige WhatsApp o correo. Solo el dato correspondiente al canal elegido será obligatorio.</p>
+    </form>
+    <div class="geek-booking-success hidden" id="geek-booking-success">
+      <div class="geek-booking-success-icon">✓</div>
+      <h4>Solicitud recibida</h4>
+      <p id="geek-booking-success-message"></p>
+      <strong id="geek-booking-reference"></strong>
+      <button id="geek-booking-new" type="button">Solicitar otro horario</button>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<footer class="main-footer">
+<div class="footer-content-grid">
+<div class="footer-item footer-logo">
+<img alt="Logo de la Empresa" class="logo-img logo-light" data-i18n-alt="alt.logoLight" src="images/logo.png"/>
+<img alt="Logo de la Empresa (modo oscuro)" class="logo-img logo-dark" data-i18n-alt="alt.logoDark" src="images/logo_blanco.png"/>
+</div>
+<div class="footer-item footer-contact">
+<h3 data-i18n="footer.contact">Contacto</h3>
+<ul>
+<li><span data-i18n="footer.phone">Teléfono:</span> <a class="footer-whatsapp-link" href="https://wa.me/59167540115" target="_blank">
+                            +591 67540115
+                        </a></li>
+</ul>
+</div>
+<div class="footer-item footer-social">
+<h3 data-i18n="footer.follow">Síguenos</h3>
+<div class="social-links">
+<a aria-label="Síguenos en Facebook" data-i18n-aria-label="aria.facebook" href="https://www.facebook.com/GeekUser" target="_blank"><i class="fab fa-facebook-f"></i></a>
+<a aria-label="Síguenos en Instagram" data-i18n-aria-label="aria.instagram" href="https://www.instagram.com/soy.geek.bo/" target="_blank"><i class="fab fa-instagram"></i></a>
+</div>
+</div>
+</div>
+<div class="footer-copyright">
+<p data-i18n="footer.copyright">© 2026 Geek. Todos los derechos reservados.</p>
+</div>
+</footer>
+<div class="fixed inset-0 bg-gray-900 bg-opacity-75 hidden z-50 overflow-y-auto flex justify-center items-start" id="cart-modal">
+<div class="modal-content-geek relative w-11/12 md:max-w-4xl mx-auto rounded-xl shadow-2xl p-8 mt-10 transform transition-all duration-300">
+<div class="flex justify-between items-center border-b-2 pb-4 mb-6 modal-header-geek">
+<h3 class="text-3xl font-extrabold text-primary" data-i18n-html="cart.title"><i class="fas fa-shopping-basket mr-3"></i>
+                    Mi Lista de Cotización
+                </h3>
+<button class="text-gray-500 hover:text-gray-800 text-3xl font-light" data-i18n-aria-label="aria.closeCart" id="close-cart-modal">×</button>
+</div>
+<div class="modal-body-geek flex flex-col lg:flex-row gap-8">
+<div class="lg:w-1/2">
+<h4 class="text-xl font-bold mb-4 text-dark-text-geek" data-i18n="cart.selectedServices">Servicios Elegidos</h4>
+<div class="space-y-4 max-h-72 overflow-y-auto mb-6 p-1" id="cart-items-list">
+<p class="text-gray-500 text-center py-4" data-i18n="cart.empty" id="cart-empty-message">Tu lista de cotización está
+                            vacía.</p>
+</div>
+</div>
+<div class="lg:w-1/2">
+<h4 class="text-xl font-bold mb-4 text-dark-text-geek border-t lg:border-t-0 pt-4 lg:pt-0" data-i18n="cart.contactData">Tus Datos
+                        de Contacto</h4>
+<form class="space-y-4" id="quote-form">
+<input class="input-field-geek w-full p-3 border rounded-lg focus:ring-2" data-i18n-placeholder="cart.placeholderName" id="user-name" placeholder="Tu Nombre Completo" required="" type="text"/>
+<input class="input-field-geek w-full p-3 border rounded-lg focus:ring-2" data-i18n-placeholder="cart.placeholderEmail" id="user-email" placeholder="Tu Correo Electrónico" required="" type="email"/>
+<input class="input-field-geek w-full p-3 border rounded-lg focus:ring-2" data-i18n-placeholder="cart.placeholderPhone" id="user-phone" placeholder="Tu Número de WhatsApp (+591...)" required="" type="text"/>
+<textarea class="input-field-geek w-full p-3 border rounded-lg focus:ring-2" data-i18n-placeholder="cart.placeholderMessage" id="user-message" placeholder="¿Tienes alguna pregunta específica? (Opcional)" rows="3"></textarea>
+<button class="btn-whatsapp-geek text-white text-lg font-extrabold py-3 px-6 rounded-xl shadow-xl w-full transition duration-300 disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center" data-i18n-html="cart.sendButton" disabled="" id="send-quote-btn" type="submit">
+<i class="fab fa-whatsapp mr-2 text-2xl"></i> Enviar Cotización Rápida
+                        </button>
+</form>
+</div>
+</div>
+</div>
+</div>
+<div class="fixed inset-0 bg-gray-900 bg-opacity-75 hidden z-50 overflow-y-auto flex justify-center items-center" id="quick-quote-modal">
+<div class="quick-modal-content-geek relative w-11/12 md:max-w-lg mx-auto rounded-xl shadow-2xl p-8 transform transition-all duration-300 bg-white dark:bg-gray-800" id="modal-content-wrapper">
+</div>
+</div>
+<a aria-label="Iniciar chat por WhatsApp" class="whatsapp-fab" data-i18n-aria-label="aria.whatsapp" href="https://wa.me/59167540115?text=Hola%2C%20me%20interesan%20sus%20servicios%20y%20necesito%20una%20consulta." id="whatsapp-fab" target="_blank">
+<i class="fab fa-whatsapp"></i>
+</a>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="js/i18n.js?v=20.1.0"></script><script src="js/main.js?v=19.6"></script>
+<script src="js/services_story.js?v=20.3.2"></script>
+<script src="js/mobile-responsive.js?v=19.6"></script>
+<script src="js/tema.js?v=19.6"></script>
+<script src="js/cart.js?v=20.1.0"></script>
+<script>
+window.GEEK_BYTE_API_URL = window.GEEK_BYTE_API_URL || 'https://gos.geek.bo/api/byte-recommend';
+window.GEEK_VOICE_API_BASE = window.GEEK_VOICE_API_BASE || 'https://gos.geek.bo/api/voice';
+window.GEEK_BOOKING_API_BASE = window.GEEK_BOOKING_API_BASE || 'https://gos.geek.bo/api/public-booking';
+window.GEEK_REVIEWS_API_BASE = window.GEEK_REVIEWS_API_BASE || 'https://gos.geek.bo/api/public-reviews';
+window.GEEK_REVIEWS_SITE_KEY = window.GEEK_REVIEWS_SITE_KEY || 'geek-bo';
+</script>
+<script src="js/testimonios.js?v=20.3.1"></script>
+<script src="js/byte.js?v=20.1.0"></script>
+<script src="js/booking.js?v=20.3.2"></script>
+<script src="js/router.js?v=19.6"></script>
+<script src="js/page_navigation.js?v=19.9.2"></script>
+</body>
+</html>
