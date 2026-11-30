@@ -1,0 +1,23 @@
+:root {
+  font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  color: #183447;
+  background: #fff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --navy: #102b3b;
+  --navy-deep: #09222f;
+  --green: #087c51;
+  --green-dark: #05613e;
+  --mint: #b6edcd;
+  --text: #183447;
+  --muted: #526775;
+  --line: #dce5e7;
+  --surface: #f3f7f6;
+  --white: #fff;
+  --radius: 16px;
+  --shadow: 0 12px 35px rgb(16 43 59 / 6%);
+  --container: 1200px;
+  --section-space: clamp(4rem, 7vw, 7rem);
+  --transition: 180ms ease;
+}
